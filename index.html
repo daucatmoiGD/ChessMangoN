@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChessMango — free offline chess analysis, bot and coach</title>
+  <meta name="description" content="ChessMango: free, offline-first chess analysis with Stockfish, a configurable bot, a chess coach, openings and puzzles. No account needed.">
+  <meta name="application-name" content="ChessMango">
+  <meta name="theme-color" content="#171e19">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <div class="sidebar-scrim" id="sidebar-scrim" aria-hidden="true"></div>
+    <aside class="app-sidebar" id="app-sidebar" aria-label="ChessMango workspace">
+      <div class="sidebar-brand-row">
+        <a class="brand" href="#analysis" aria-label="ChessMango home">
+          <span class="brand-mark"><img src="icons/icon.svg" alt="" width="34" height="34"></span>
+          <span class="brand-copy"><strong>ChessMango</strong><small>PLAY · LEARN · IMPROVE</small></span>
+        </a>
+        <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close navigation">×</button>
+      </div>
+      <div class="sidebar-overline">YOUR CHESS SPACE</div>
+      <nav id="nav" aria-label="Main navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-status">
+          <span class="online-indicator" aria-hidden="true"></span>
+          <span id="online" class="small muted"></span>
+        </div>
+        <div class="sidebar-footnote">A little better, every move.</div>
+      </div>
+    </aside>
+
+    <div class="main-shell">
+      <header class="app-topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-button" id="mobile-menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+          <div class="page-context">
+            <div class="page-eyebrow">CHESSMANGO <span>/</span> WORKSPACE</div>
+            <h1 id="page-title">Analysis</h1>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <span class="topbar-note">Your board. Your pace.</span>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+            <span class="theme-toggle-icon" aria-hidden="true"></span>
+            <span class="theme-toggle-label">Light mode</span>
+          </button>
+        </div>
+      </header>
+      <main id="app" data-page="analysis"></main>
+    </div>
+  </div>
+  <noscript><p>ChessMango needs JavaScript.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
